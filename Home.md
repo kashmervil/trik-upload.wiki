@@ -43,9 +43,7 @@ The following steps are self-explanatory, so let us cover them briefly.
 
 + After a successful connection press `Upload` button, and it'll copy all of the files in your Release\ folder. Notice that TRIK-Upload works only with Release builds (as it is created for IoT devices, where difference in configurations may be significant). That's why it forces you to use "Release Build" configuration for your project when uploading (in case you have not updated release build for latest changes) [[media/working5.png]]
 ##Results
-Here is the final result of our work. The uploaded program is running on a remote device. We can see the interactive output from program. 
-
-[[media/result-small.gif]]
+Here is the final result of our work. The uploaded program is running on a remote device. We can see the interactive output from program. [[media/result-small.gif]]
 
 Hope this helps.
 
